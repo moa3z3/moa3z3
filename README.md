@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi 👋 I'm Moaaz Rashed
 
-<!--
-**moa3z3/moa3z3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 Who am I?
+I'm a developer interested in **Java and IoT**.  
+I enjoy building projects and continuously learning new technologies.
 
-Here are some ideas to get you started:
+## 🚀 What I'm currently working on
+- Learning **Java**
+- Practicing **Object-Oriented Programming**
+- Building **IoT projects**
+- Improving my **problem-solving skills**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+- Java
+- Git & GitHub
+- IoT Platforms
+- Arduino (if you use it)
+- VS Code / IntelliJ
